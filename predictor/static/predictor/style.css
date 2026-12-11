@@ -1,0 +1,208 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6fb;
+    color: #202b45;
+}
+
+/* Header */
+
+.header {
+    background: #172554;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #a5b4fc;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+
+/* Hero Section */
+
+.hero {
+    background: linear-gradient(120deg, #172554, #5145cd);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #e0e7ff;
+    line-height: 1.7;
+}
+
+/* Main Container */
+
+.container {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Prediction Form */
+
+.form-card {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.07);
+}
+
+.form-card h2 {
+    color: #172554;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+/* Form Fields */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-grid p {
+    margin-bottom: 0;
+}
+
+.form-grid label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.form-grid input,
+.form-grid select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d7dce8;
+    border-radius: 7px;
+    font-size: 14px;
+    background: #fff;
+}
+
+.form-grid input:focus,
+.form-grid select:focus {
+    outline: none;
+    border-color: #5145cd;
+    box-shadow: 0 0 0 3px #5145cd20;
+}
+
+/* Button */
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #5145cd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+}
+
+button:hover {
+    background: #382e9e;
+}
+
+/* Result Styling */
+
+.result-card {
+    background: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.07);
+}
+
+.rent {
+    font-size: 45px;
+    font-weight: bold;
+    color: #159568;
+    margin: 20px 0;
+}
+
+/* History Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    background: #172554;
+    color: white;
+    padding: 14px;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+/* Footer */
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    background: #172554;
+    color: white;
+    margin-top: 50px;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 650px) {
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-card {
+        padding: 22px;
+    }
+}

@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rent Prediction Result</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'predictor/style.css' %}">
+    <link rel="stylesheet" href="{% static 'predictor/style.css' %}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Prediction Result</h1>
+
+    <h2>Estimated Monthly Rent</h2>
+
+    <h1 class="rent">
+        ₹ {{ rent }}
+    </h1>
+
+    <h3>Property Details</h3>
+
+    <p>Location: {{ details.location }}</p>
+
+    <p>Area: {{ details.area_sqft }} sq.ft.</p>
+
+    <p>Furnishing: {{ details.furnishing }}</p>
+
+    <p>Floor: {{ details.floor_number }}</p>
+
+    <p>Building Age: {{ details.building_age }} years</p>
+
+    <p>Bathrooms: {{ details.bathrooms }}</p>
+
+    <p>Parking: {{ details.parking }}</p>
+
+    <p>Metro Distance: {{ details.metro_distance_km }} KM</p>
+
+    <p>Property Type: {{ details.property_type }}</p>
+
+    <br>
+
+    <a href="/">Predict Another Property</a>
+
+</div>
+
+</body>
+</html>

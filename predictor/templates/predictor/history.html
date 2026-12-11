@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction History</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'predictor/style.css' %}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Prediction History</h1>
+
+    <table>
+
+        <tr>
+            <th>Location</th>
+            <th>Area</th>
+            <th>Furnishing</th>
+            <th>Predicted Rent</th>
+            <th>Date</th>
+        </tr>
+
+        {% for record in records %}
+
+        <tr>
+
+            <td>{{ record.location }}</td>
+
+            <td>{{ record.area_sqft }}</td>
+
+            <td>{{ record.furnishing }}</td>
+
+            <td>₹{{ record.predicted_rent }}</td>
+
+            <td>{{ record.created_at|date:"d-m-Y" }}</td>
+
+        </tr>
+
+        {% empty %}
+
+        <tr>
+            <td colspan="5">No prediction records available.</td>
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+    <br>
+
+    <a href="/">Back to Home</a>
+
+</div>
+
+</body>
+</html>

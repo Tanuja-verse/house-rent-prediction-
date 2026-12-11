@@ -1,0 +1,90 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Bangalore 1 BHK Rent Prediction</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="{% static 'predictor/style.css' %}">
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header class="header">
+
+    <div class="logo">
+        Rent<span>Wise</span>
+    </div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="{% url 'history' %}">History</a>
+        <a href="/admin/">Admin</a>
+    </nav>
+
+</header>
+
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+    <h1>1 BHK House Rent Prediction</h1>
+
+    <p>
+        Bangalore Rental Price Estimator
+        <br>
+        Predict your monthly house rent using Machine Learning.
+    </p>
+
+</section>
+
+
+<!-- Prediction Form -->
+
+<div class="container">
+
+    <div class="form-card">
+
+        <h2>Enter Property Details</h2>
+
+        <form method="POST" action="{% url 'predict' %}">
+
+            {% csrf_token %}
+
+            <div class="form-grid">
+
+                {{ form.as_p }}
+
+            </div>
+
+            <button type="submit">
+                Predict Monthly Rent
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- Footer -->
+
+<footer class="footer">
+
+    Bangalore 1 BHK Rent Prediction System
+    <br><br>
+    Powered by Django and Machine Learning
+
+</footer>
+
+</body>
+</html>
